@@ -1,0 +1,13 @@
+- Umgebung: 
+    - Büro/Kommandozentrale einer Polizeistation
+    - Spieler befindet sich an seinem Schreibtisch im Büro
+    - Schreibtisch mit Computer, Telefon, Funkgerät?
+- Aktionen des Spielers:
+    - mit geiselnehmer sprechen
+    - mit Kollegen (experten)
+    - Datenbank durchsuchen
+    - evtl. telefonieren
+    - entscheidungen über taktisches vorgehen treffen (SWAT, forderungen vom Geiselnehmer)
+- Optionale Erweiterungen:
+    - Ort ist in einer mobilen Zentrale vor Ort der Geiselnahme (audio->
+    - Geiselnehmer kann Kameras zerstören wenn man sich "exposed"
