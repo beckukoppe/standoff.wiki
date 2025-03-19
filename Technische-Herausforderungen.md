@@ -1,3 +1,8 @@
-Technische Ideen/herausforderungen
+- Echtzeitverarbeitung und Reaktionsgeschwindigkeit
+- Mehrere modelle
+    - Koordination
+    - Ressourcen
 
-[Kapitel-Eins](https://github.com/beckukoppe/standoff-material/blob/main/Pr%C3%A4sentation/Kapitel-Eins/pr%C3%A4sentation.pdf)
+- Kontrolle der Geschichte
+    - Initiale Prompts müssen präzise sein
+    - Darstellung muss zu Geschichte passen
