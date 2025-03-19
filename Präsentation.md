@@ -1,1 +1,1 @@
-[presentation.pdf](https://github.com/beckukoppe/standoff/wiki/Präsentation/Abschnitt-Eins/presentation.pdf)
+[presentation.pdf](https://github.com/beckukoppe/standoff/wiki/Präsentation/Eins/presentation.pdf)
