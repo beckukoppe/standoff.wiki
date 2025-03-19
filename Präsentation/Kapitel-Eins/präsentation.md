@@ -8,7 +8,7 @@ class: titel
 
 # LLM-gesteuerte Agenten in Computerspielen
 
-`Abschnitt Eins`
+`Kapitel Eins`
 
 ---
 <!-- _class: lead -->
