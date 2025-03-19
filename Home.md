@@ -1,5 +1,5 @@
 - [Spielidee/visionen](https://github.com/beckukoppe/standoff/wiki/Spielidee)
-- Moodboard
-- Technische Ideen/Herausforderungen
-- Open-Source Models
-- Frameworks
+- Moodboard(https://github.com/beckukoppe/standoff/wiki/moodboard)
+- Technische Ideen/Herausforderungen(https://github.com/beckukoppe/standoff/wiki/technische_ideen)
+- Open-Source Models(https://github.com/beckukoppe/standoff/wiki/models)
+- Frameworks(https://github.com/beckukoppe/standoff/wiki/frameworks)
