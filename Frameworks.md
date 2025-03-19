@@ -1,7 +1,14 @@
 All frameworks should be under a open source licence. MIT is optimal.
 
 ## LLM
+### Backend
+- llamacpp
+- ollama
+- ...
+
+### Model
 - Deepseek r1
+- ...
 
 ## Text-to-speech
 - Piper (fast, but low quality): https://github.com/rhasspy/piper/tree/master
