@@ -1,13 +1,8 @@
 All frameworks should be under a open source licence. MIT is optimal.
 
-## LLM
-### Backend
+## LLM Backend
 - llamacpp
 - ollama
-- ...
-
-### Model
-- Deepseek r1
 - ...
 
 ## Text-to-speech
