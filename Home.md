@@ -1,4 +1,4 @@
-- Spielidee/visionen
+- (Spielidee/visionen)[https://github.com/beckukoppe/standoff/wiki/Spielidee]
 - Moodboard
 - Technische Ideen/Herausforderungen
 - Open-Source Models
