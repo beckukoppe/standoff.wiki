@@ -1,1 +1,5 @@
-Welcome to the standoff wiki!
+- Spielidee/visionen
+- Moodboard
+- Technische Ideen/Herausforderungen
+- Open-Source Models
+- Frameworks
