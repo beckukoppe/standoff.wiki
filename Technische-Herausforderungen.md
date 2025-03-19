@@ -1,2 +1,3 @@
 Technische Ideen/herausforderungen
-[[Abschnitt-Eins|Präsentation/Abschnitt-Eins/presentation.pdf]]
+
+[View PDF](https://github.com/beckukoppe/standoff/wiki/Präsentation/Abschnitt-Eins/presentation.pdf)
