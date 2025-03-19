@@ -1,4 +1,4 @@
-## Herausforderungen
+## Technische Herausforderungen
 
 - Echtzeitverarbeitung und Reaktionsgeschwindigkeit
 - Mehrere modelle
