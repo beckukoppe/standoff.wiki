@@ -1,2 +1,2 @@
-- in welcher form frameworks/models auswählen (wie festhalten warum)
-- Wann Server? Wie Zugriff? Welche Leistung?
+- In welcher Form soll ausgewählt werden welche model/framework benutzt werden wird?
+- Zugriff auf Server für LLM? Welche Leistung?
