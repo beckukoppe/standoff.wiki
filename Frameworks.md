@@ -5,7 +5,9 @@ All frameworks should be under a open source licence. MIT is optimal.
 - **vLLM:** [not tested] (A high-throughput, GPU-optimized LLM inference engine designed for fast, efficient text generation in server-based applications)
 
 ## Text-to-speech
-- **Piper:** (fast, but low quality): https://github.com/rhasspy/piper/tree/master
+**Piper:**
+    - Link: https://github.com/rhasspy/piper/tree/master
+    - Fast but low quality
 - **OpenVoiceV2:** https://huggingface.co/myshell-ai/OpenVoiceV2#openvoice-v2
 
 ## Speech-to-Text
