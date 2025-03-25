@@ -3,6 +3,7 @@ All frameworks should be under a open source licence. MIT is optimal.
 ## LLM Backend
 - **llama.cpp:** [not tested]
     - (A lightweight, CPU-friendly inference framework for running LLaMA-based models locally with low memory usage and efficient quantization.)
+- **Ollama** ???
 - **vLLM:** [not tested]
     - (A high-throughput, GPU-optimized LLM inference engine designed for fast, efficient text generation in server-based applications)
 
