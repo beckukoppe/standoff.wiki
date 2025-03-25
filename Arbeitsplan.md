@@ -5,6 +5,7 @@
 ### Woche 2+3
 - mindestens **tts** und **stt** als Prototypen
 - llm aus python script
+- eventuell als eine anwendung
 - eventuell Server
 
 ### Woche 1
