@@ -1,6 +1,9 @@
 ## Technische Herausforderungen
 
 - Echtzeitverarbeitung und Reaktionsgeschwindigkeit
+
+- Models wollen nicht "böse" sein
+
 - Mehrere modelle
     - Koordination
     - Ressourcen
