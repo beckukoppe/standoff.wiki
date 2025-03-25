@@ -2,7 +2,7 @@
 
 ## Spezifisch
 
-### Woche 2 + 3
+### Woche 2 u. 3
 - mindestens tts, stt als Prototypen
 - eventuell Server
 
