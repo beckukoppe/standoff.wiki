@@ -1,3 +1,9 @@
+# Gesamt für kurze antwort
+- llm ==> Spieler 1s + 2s = 3s (plus eventuell download mp3)
+- Spieler ==> llm 0.5s
+
+- => Gesamt <5s ist möglich
+
 # Whisper (stt)
 - 0.1-0.2s für 5s Audio
 - => fast-whisper soll 4x schneller sein [ungetestet]
