@@ -6,7 +6,6 @@
 - mindestens **tts** und **stt** als Prototypen
 - llm aus python script
 
-
 - eventuell Server
 
 ### Woche 1
