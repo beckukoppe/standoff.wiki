@@ -1,1 +1,2 @@
 - in welcher form frameworks/models auswählen (wie festhalten warum)
+- Wann Server? Wie Zugriff? Welche Leistung?
