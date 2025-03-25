@@ -7,3 +7,4 @@
 ### Woche 1
 - grobe Spielidee
 - Arbeitsplan
+- Latenzabschätzung
