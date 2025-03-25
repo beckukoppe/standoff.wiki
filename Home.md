@@ -1,5 +1,3 @@
-# Überblick
-
 ## Allgemein
 - [Arbeitsplan](https://github.com/beckukoppe/standoff/wiki/Arbeitsplan)
 - [Todo](https://github.com/beckukoppe/standoff/wiki/Todo)
