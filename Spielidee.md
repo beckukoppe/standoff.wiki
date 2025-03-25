@@ -11,3 +11,5 @@
 - Optionale Erweiterungen:
     - Ort ist in einer mobilen Zentrale vor Ort der Geiselnahme (audio->
     - Geiselnehmer kann Kameras zerstören wenn man sich "exposed"
+
+- Beurlaubung wenn man quatsch erzählt
