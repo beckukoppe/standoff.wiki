@@ -1,4 +1,4 @@
-TODO: 
+## Scratchpad
 - wie gedächnis?
 - deutsches wiki
 - latenz abschätzen !!!! wichtig !!!! (mit ollama)
@@ -13,3 +13,4 @@ TODO:
 - Startpromts
 - 
 
+## Strukturiert
