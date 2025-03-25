@@ -15,8 +15,10 @@ All frameworks should be under a open source licence. MIT is optimal.
     - https://huggingface.co/myshell-ai/OpenVoiceV2#openvoice-v2
     - high quality but medium speed
 
-- **...**
-    - ...
+- **Coqui TTS** (favorite)
+    - medium quality but high speed
+    - https://github.com/coqui-ai/TTS
+
 
 ## Speech-to-Text
 - **OpenAi whisper:** https://github.com/openai/whisper
