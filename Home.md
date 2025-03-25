@@ -2,6 +2,8 @@
 
 ## Allgemein
 - [Arbeitsplan](https://github.com/beckukoppe/standoff/wiki/Arbeitsplan)
+- [Todo](https://github.com/beckukoppe/standoff/wiki/Todo)
+- [Fragen](https://github.com/beckukoppe/standoff/wiki/Fragen)
 
 ## Spiel
 - [Vision](https://github.com/beckukoppe/standoff/wiki/Vision)
