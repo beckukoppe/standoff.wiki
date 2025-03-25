@@ -7,4 +7,4 @@
 ## Geiselnehmer
 - Mit ihm verhandlen
 - Beziehung aufbauen
-- ist gestresst/ruhig/skeptisch/...
+- ist gestresst/ruhig/skeptisch/... -> Stressmeter
