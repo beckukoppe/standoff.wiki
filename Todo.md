@@ -1,7 +1,7 @@
 TODO: 
 - wie gedächnis?
 - deutsches wiki
-- latenz abschätzen
+- latenz abschätzen !!!! wichtig !!!!
 - ereignisse im spiel -> llvm (bereiche)
 - was ist wichtig bei model?
 - Moodboards
