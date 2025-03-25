@@ -17,6 +17,8 @@ All frameworks should be under a open source licence. MIT is optimal.
 
 - **Coqui TTS** (favorite)
     - medium quality but high speed
+    - runs on CPU & GPU
+    - docker
     - https://github.com/coqui-ai/TTS
 
 
