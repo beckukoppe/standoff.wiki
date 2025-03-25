@@ -10,4 +10,4 @@
 ### Woche 1
 - grobe Spielidee
 - Arbeitsplan
-- Latenzabschätzung
+- [Latenz](https://github.com/beckukoppe/standoff/wiki/Latenz)
