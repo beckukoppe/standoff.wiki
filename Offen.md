@@ -3,6 +3,10 @@
 
 - Wie Gedächnis llm? / reicht das "normale" oder braucht es extra maßnahmen
 
+## Ereignisse im Spiel
+- Bereiche
+- Wie genau werden die bewegungsinformationen an die llm übergeben?
+
 
 
 ## Model
