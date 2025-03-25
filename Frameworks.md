@@ -1,8 +1,10 @@
 All frameworks should be under a open source licence. MIT is optimal.
 
 ## LLM Backend
-- **llama.cpp:** [not tested] (A lightweight, CPU-friendly inference framework for running LLaMA-based models locally with low memory usage and efficient quantization.)
-- **vLLM:** [not tested] (A high-throughput, GPU-optimized LLM inference engine designed for fast, efficient text generation in server-based applications)
+- **llama.cpp:** [not tested]
+    - (A lightweight, CPU-friendly inference framework for running LLaMA-based models locally with low memory usage and efficient quantization.)
+- **vLLM:** [not tested]
+    - (A high-throughput, GPU-optimized LLM inference engine designed for fast, efficient text generation in server-based applications)
 
 ## Text-to-speech
 - **Piper:**
@@ -16,8 +18,8 @@ All frameworks should be under a open source licence. MIT is optimal.
     - ...
 
 ## Speech-to-Text
-- OpenAi whisper: https://github.com/openai/whisper
+- **OpenAi whisper:** https://github.com/openai/whisper
     - relatively fast but medium accuracy
 
-- Fast-Whisper
+- **Fast-Whisper:**
     - ...
