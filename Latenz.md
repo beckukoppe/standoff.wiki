@@ -1,3 +1,7 @@
+## Whisper (stt)
+- 0.1-0.2s für 5s Audio
+=> fast-whisper soll 4x schneller sein [ungetestet]
+
 ## Coqui (tts)
 ### System
 - en
