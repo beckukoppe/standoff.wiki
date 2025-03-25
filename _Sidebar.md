@@ -28,6 +28,7 @@
         <ul>
           <li><a href="Frameworks">Frameworks</a></li>
           <li><a href="Models">Models</a></li>
+          <li><a href="Latenz">Latenz</a></li>
         </ul>
       </li>
     </ul>
