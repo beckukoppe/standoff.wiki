@@ -7,7 +7,7 @@
 - llm aus python script
 
 - eventuell Server
--fsdfsdf
+- fsdfsdf
 
 ### Woche 1
 - grobe Spielidee
