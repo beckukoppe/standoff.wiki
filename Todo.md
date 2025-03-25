@@ -1,7 +1,6 @@
 ## Scratchpad
 - wie gedächnis?
 - deutsches wiki
-- latenz abschätzen !!!! wichtig !!!! (mit ollama)
 - ereignisse im spiel -> llvm (bereiche)
 - was ist wichtig bei model?
 - Moodboards
