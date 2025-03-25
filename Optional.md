@@ -1,6 +1,6 @@
 ## Pressekonferenz
 - Reporter stellen Fragen
-- Bezihung mit Geiselnehmer wird durch AUssagen beeinflusst
+- Bezihung mit Geiselnehmer wird durch Aussagen beeinflusst
 
 ## Polizei Datenbank
 - kann vom Spieler durchsucht werden
