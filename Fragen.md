@@ -1,0 +1,1 @@
+- in welcher form frameworks/models auswählen (wie festhalten warum)
