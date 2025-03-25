@@ -11,7 +11,7 @@
 
 ## Technik
 ### Theoretisch
-- [Offen](https://github.com/beckukoppe/standoff/wiki/Offen)
+- [Unklar](https://github.com/beckukoppe/standoff/wiki/Unklar)
 
 - [Aufbau](https://github.com/beckukoppe/standoff/wiki/Aufbau)
 - [Herausforderungen](https://github.com/beckukoppe/standoff/wiki/Herausforderungen)
