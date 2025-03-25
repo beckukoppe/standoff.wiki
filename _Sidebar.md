@@ -19,7 +19,7 @@
     <ul>
       <li><strong>Theoretisch</strong>
         <ul>
-          <li><a href="Offen">Offen</a></li>
+          <li><a href="Unklar">Offen</a></li>
           <li><a href="Aufbau">Aufbau</a></li>
           <li><a href="Herausforderungen">Herausforderungen</a></li>
         </ul>
