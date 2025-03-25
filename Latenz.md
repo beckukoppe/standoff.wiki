@@ -1,6 +1,6 @@
 ## Whisper (stt)
 - 0.1-0.2s für 5s Audio
-=> fast-whisper soll 4x schneller sein [ungetestet]
+- => fast-whisper soll 4x schneller sein [ungetestet]
 
 ## Coqui (tts)
 ### System
@@ -9,8 +9,8 @@
 ### Ergebnis
 - 2s für 12s Audio
 - 7s für 48s Audio
-=> heißer Kanidat
-=> wahrscheinlich englisches Spiel
+- => heißer Kanidat
+- => wahrscheinlich englisches Spiel
 
 ## LLM
 ### System
