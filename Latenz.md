@@ -12,7 +12,7 @@
 - => heißer Kanidat
 - => wahrscheinlich englisches Spiel
 
-# LLM (Klein)
+# LLM (klein)
 ### System
 - Phi-2 7B 
 - Laptop mit rtxA2000 und i7-12700H
