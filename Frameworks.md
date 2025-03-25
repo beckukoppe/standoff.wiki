@@ -12,8 +12,12 @@ All frameworks should be under a open source licence. MIT is optimal.
     - https://huggingface.co/myshell-ai/OpenVoiceV2#openvoice-v2
     - high quality but medium speed
 
+- **...**
+    - ...
+
 ## Speech-to-Text
 - OpenAi whisper: https://github.com/openai/whisper
     - relatively fast but medium accuracy
 
 - Fast-Whisper
+    - ...
