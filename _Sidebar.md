@@ -9,6 +9,7 @@
 
   <li><strong>Spiel</strong>
     <ul>
+      <li><a href="Spielidee">Spielidee</a></li>
       <li><a href="Vision">Vision</a></li>
       <li><a href="Moodboards">Moodboards</a></li>
       <li><a href="Optional">Optional</a></li>
