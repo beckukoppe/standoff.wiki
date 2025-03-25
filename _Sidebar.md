@@ -1,18 +1,35 @@
-- **Allgemein**
-  - [Arbeitsplan](Arbeitsplan)
-  - [Todo](Todo)
-  - [Fragen](Fragen)
+<ul>
+  <li><strong>Allgemein</strong>
+    <ul>
+      <li><a href="Arbeitsplan">Arbeitsplan</a></li>
+      <li><a href="Todo">Todo</a></li>
+      <li><a href="Fragen">Fragen</a></li>
+    </ul>
+  </li>
 
-- **Spiel**
-  - [Vision](Vision)
-  - [Moodboards](Moodboards)
-  - [Optional](Optional)
+  <li><strong>Spiel</strong>
+    <ul>
+      <li><a href="Vision">Vision</a></li>
+      <li><a href="Moodboards">Moodboards</a></li>
+      <li><a href="Optional">Optional</a></li>
+    </ul>
+  </li>
 
-- **Technik**
-  - **Theoretisch**
-    - [Offen](Offen)
-    - [Aufbau](Aufbau)
-    - [Herausforderungen](Herausforderungen)
-  - **Praktisch**
-    - [Frameworks](Frameworks)
-    - [Models](Models)
+  <li><strong>Technik</strong>
+    <ul>
+      <li><strong>Theoretisch</strong>
+        <ul>
+          <li><a href="Offen">Offen</a></li>
+          <li><a href="Aufbau">Aufbau</a></li>
+          <li><a href="Herausforderungen">Herausforderungen</a></li>
+        </ul>
+      </li>
+      <li><strong>Praktisch</strong>
+        <ul>
+          <li><a href="Frameworks">Frameworks</a></li>
+          <li><a href="Models">Models</a></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
