@@ -5,7 +5,7 @@ Open Source LLM models
  - Modelle können jederzeit und einfach ausgetauscht werden
 
 
-## Latenz Test Beispiel (Phi-2 2,7B) mit Laptop
+## Latenz Test Beispiel (Phi-2 2,7B) auf Laptop mit rtxA2000
 
 
 **(<1s)**
