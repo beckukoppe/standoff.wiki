@@ -1,11 +1,19 @@
-## LLM
+## Coqui (tts)
+### System
+- en
+- CPU ryzzen7 5800xt
+### Ergebnis
+- 2s für 12s Audio
+- 7s für 48s Audio
+=> heißer Kanidat
+=> wahrscheinlich englisches Spiel
 
+## LLM
 ### System
 - Phi-2 7B 
 - Laptop mit rtxA2000 und i7-12700H
 
 ### Ergebnis
-
 **(<1s)**
 >>> hallo
  Hallo Inspektor! I am here to assist you in your quest for knowledge. How may I be of service to you 
