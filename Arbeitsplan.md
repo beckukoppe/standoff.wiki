@@ -11,7 +11,7 @@
 ### Woche 4
 - tts pro Satz -> geringere Latenz
 - llm prompts: Möglichkeiten/Einschränkungen bzgl. Rollenspiel und Story
-- llm Kommandos wie z.B #skip
+- llm Kommandos wie z.B #stay_silent
 
 ---
 
