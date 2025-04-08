@@ -13,6 +13,7 @@
 - llm prompts: Möglichkeiten/Einschränkungen
 - llm Kommandos wie z.B #skip
 
+---
 
 ### Woche 2+3
 - mindestens **tts** und **stt** als Prototypen
