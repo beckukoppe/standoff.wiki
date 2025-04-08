@@ -9,9 +9,9 @@
 ---
 
 ### Woche 4
-- tts pro satz -> geringere latenz
-- llm prompts
-- llm kommandos wie z.B #skip
+- tts pro Satz -> geringere Latenz
+- llm prompts: Möglichkeiten/Einschränkungen
+- llm Kommandos wie z.B #skip
 
 
 ### Woche 2+3
