@@ -6,6 +6,8 @@
 - Kriterienkatalog
 - Bewertung Model/Frameworks
 
+---
+
 ### Woche 4
 - tts pro satz -> geringere latenz
 - llm prompts
@@ -17,6 +19,8 @@
 - llm aus python script
 - python Einarbeitung
 - all-in-one Anwendung
+
+---
 
 ### Woche 1
 - grobe Spielidee
