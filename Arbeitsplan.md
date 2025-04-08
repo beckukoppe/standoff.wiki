@@ -12,7 +12,8 @@
 ### Woche 2+3
 - mindestens **tts** und **stt** als Prototypen
 - llm aus python script
-- eventuell als eine anwendung
+- python Einarbeitung
+- all-in-one Anwendung
 
 ### Woche 1
 - grobe Spielidee
