@@ -14,6 +14,7 @@
 - Request (LLM content) -> Response (wav file)
 
 ## Probleme:
+- Bisher nur Englisch
 - TTS große Latenz bei langen Texten -> Lösung: In Sätze splitten
 - CoquiTTS auf GPU laufen lassen [TTS auf Server verlegen]
 
