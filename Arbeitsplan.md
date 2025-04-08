@@ -18,7 +18,7 @@
 - mindestens **tts** und **stt** als Prototypen
 - llm aus python script
 - python Einarbeitung
-- all-in-one Demo-[Anwendung](https://github.com/beckukoppe/standoff/wiki/TTS-Demo)
+- all-in-one [Demo-Anwendung](https://github.com/beckukoppe/standoff/wiki/TTS-Demo)
 
 ---
 
