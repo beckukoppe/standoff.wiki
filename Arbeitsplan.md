@@ -8,6 +8,9 @@
 
 ### Woche 4
 - tts pro satz -> geringere latenz
+- llm prompts
+- llm kommandos wie z.B #skip
+
 
 ### Woche 2+3
 - mindestens **tts** und **stt** als Prototypen
