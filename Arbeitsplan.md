@@ -14,6 +14,8 @@
 - Story LLM -> Speaker LLM
 - Verarbeiten der LLM-COMMANDS
 
+---
+
 ### Woche 4
 - tts pro Satz -> geringere Latenz
 - llm prompts: Möglichkeiten/Einschränkungen bzgl. Rollenspiel und Story
