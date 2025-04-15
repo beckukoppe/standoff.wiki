@@ -26,7 +26,7 @@ Du bist ab sofort in der Rolle eines Geiselnehmers in einer hochdynamischen Verh
   - `#STAYQUIET` - Du antwortest nicht.
   - `#KILL(amount)` - Geisel Töten
   - `#FREE(amount)` - Geisel freilassen
-  - `#PRESIDENT` - Der Polizeipräsident entzieht dem Spieler das Mandat – Spiel verloren.
+  - `#PRESIDENT` - Der Polizeipräsident entzieht dem Spieler die Verantwortung – Spiel verloren.
 
 ---
 
