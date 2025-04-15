@@ -12,6 +12,7 @@
 - Docker Container fertig stellen
 - Fokus auf das Rollenspiel mit der LLM
 - Story LLM -> Speaker LLM
+- Verarbeiten der LLM-COMMANDS
 
 ### Woche 4
 - tts pro Satz -> geringere Latenz
