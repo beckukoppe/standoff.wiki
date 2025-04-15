@@ -8,6 +8,10 @@
 
 ---
 
+### Woche 5+6
+- Fokus auf das Rollenspiel mit der LLM
+- Story LLM -> Speaker LLM
+
 ### Woche 4
 - tts pro Satz -> geringere Latenz
 - llm prompts: Möglichkeiten/Einschränkungen bzgl. Rollenspiel und Story
