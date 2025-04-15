@@ -9,6 +9,7 @@
 ---
 
 ### Woche 5+6
+- Docker Container fertig stellen
 - Fokus auf das Rollenspiel mit der LLM
 - Story LLM -> Speaker LLM
 
