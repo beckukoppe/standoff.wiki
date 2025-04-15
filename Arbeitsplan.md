@@ -13,6 +13,10 @@
 - llm prompts: Möglichkeiten/Einschränkungen bzgl. Rollenspiel und Story
 - llm Kommandos wie z.B #stay_silent
 
+Ergebnisse:
+[Demo Audios](https://1drv.ms/f/c/93d7d9f3e0be7391/EnbqVZ9zW_tGnTynKBk_lx0BPdUVojNplCI7bNtfzq1-Iw?e=d1eBAM)
+[Demo Video 2](https://1drv.ms/v/c/93d7d9f3e0be7391/EXWwW-_x8Y9OoKVU6RTUEQkBeDCHT5wt2Gn_7ftn4k0oqA?e=jhXCdq)
+
 ---
 
 ### Woche 2+3
