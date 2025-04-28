@@ -2,12 +2,6 @@
 
 ## Spezifisch
 
-### Am Ende
-- Kriterienkatalog
-- Bewertung Model/Frameworks
-
----
-
 ### Woche 5+6
 - Docker Container fertig stellen
 - Fokus auf das Rollenspiel mit der LLM
