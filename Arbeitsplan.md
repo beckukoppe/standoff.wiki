@@ -1,6 +1,25 @@
-## Allgemein
 
-## Spezifisch
+### Woche 8
+- Roleplay-Demo work in progress -> mehr Zeit zum Verfeinern
+- **Herausforderungen**: 
+   - Multispeaker-Conversation
+   - History-Tracking (sprechen mit sich selber)
+   - LLM verfolgt nicht anweisung -> wiederholung
+   - API-Call Syntax (role: user/system)
+   - Zu viele Befehle -> Bei jedem prompt erwartende Befehle aufzeigen
+
+- TODO:
+   - Objectives (Aufgaben für den Player erstellt vom Gamemaster) *[500mio. organisieren, Reporter organisiere + Zeitlimit]*
+   - Staged Events *[Special Forces bestellen, Androhung von hostage taker ausführen]*
+   - Operations *[Special Forces berichten von Geschehen]* -> evtl Entscheidungen
+
+- Einschränkungen:
+   - nicht in Echtzeit (Rundenbasiert)
+   - keine Hintergrund LLM tasks
+
+- Wie soll die Präsentation aussehen?
+
+### Woche 7
 
 ### Woche 5+6
 - Docker Container fertig stellen
