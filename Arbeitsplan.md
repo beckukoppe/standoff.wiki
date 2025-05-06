@@ -7,6 +7,7 @@
    - LLM verfolgt nicht anweisung -> wiederholung
    - API-Call Syntax (role: user/system)
    - Zu viele Befehle -> Bei jedem prompt erwartende Befehle aufzeigen
+   - Allgemeine Bugs im Code
 
 - TODO:
    - Objectives (Aufgaben für den Player erstellt vom Gamemaster) *[500mio. organisieren, Reporter organisiere + Zeitlimit]*
