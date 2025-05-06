@@ -13,6 +13,7 @@
    - Objectives (Aufgaben für den Player erstellt vom Gamemaster) *[500mio. organisieren, Reporter organisiere + Zeitlimit]*
    - Staged Events *[Special Forces bestellen, Androhung von hostage taker ausführen]*
    - Operations *[Special Forces berichten von Geschehen]* -> evtl Entscheidungen
+   - siegesbedingung (spielende)
 
 - Einschränkungen:
    - nicht in Echtzeit (Rundenbasiert)
