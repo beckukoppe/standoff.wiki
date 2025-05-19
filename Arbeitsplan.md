@@ -7,6 +7,10 @@ Probleme:
 - langsame entwiclung, weil mann immer wieder auf die llms warten muss
 - () als command syntax ungeeignet, da die llm diese immer wieder in ihrem text verwendet
 
+Frage:
+- wann präsentations termin
+- online oder in person?
+
 ---
 
 ### Woche 8
