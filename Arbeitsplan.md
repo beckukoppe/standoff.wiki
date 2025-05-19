@@ -12,7 +12,7 @@ Operation (und Event und Objective) umgesetzt.
 
 Probleme:
 - weitere probleme mit persönlichkeits wechseln --> immer abwechselnd user - llm - user - llm
-- langsame entwiclung, weil mann immer wieder auf die llms warten muss
+- langsame Entwiclung, weil mann immer wieder auf die llms warten muss -> Lösung wäre vorgefertigte memory (aber auch das aufwand einzuführen)
 - () als command syntax ungeeignet, da die llm diese immer wieder in ihrem text verwendet
 
 [Teschnische Lektionen](https://github.com/beckukoppe/standoff/wiki/Teschnische Lektionen)
