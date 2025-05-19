@@ -6,6 +6,8 @@ TODO
 
 ### Woche 9 + 10
 
+#### Operation
+
 Operation (und Event und Objective) umgesetzt.
 
 [Überblick Operation](https://github.com/beckukoppe/standoff/wiki/Ueberblick)
@@ -13,7 +15,7 @@ Operation (und Event und Objective) umgesetzt.
 #### Gelöst:
 - weitere probleme mit persönlichkeits wechseln --> immer abwechselnd user - llm - user - llm
 
-#### Sonstige Probleme:
+#### Probleme:
 - langsame Entwiclung, weil mann immer wieder auf die llms warten muss -> Lösung wäre vorgefertigte memory (aber auch das aufwand einzuführen)
 
 [Teschnische Lektionen](https://github.com/beckukoppe/standoff/wiki/Teschnische Lektionen)
