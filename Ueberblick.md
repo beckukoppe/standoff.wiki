@@ -2,14 +2,16 @@
 - llm bestimmt wann welche operations möglich sind
 - etwa special-operation team einsetzen oder Scharfschützen
 
-## Angedachte Umsetzung
+## Probleme
+
+#### Angedachte Umsetzung
 - Nach dem der Spieler eine Operation startet wird eine Einleitung generiert
 - Dann immer Schritt weise eine Block an erzählung, eine Liste der Möglichkeiten, die Auswahl des Spielers
 
-## Spielerisches Problem
+#### Spielerisches Problem
 - dreht sich im kreis und führt zu nichts
 - grenzen fehlen aber trotzdem zu einefachen, zu vorhersehbare möpglichkeiten
 - die handlungen in der Operation haben keine wirklichen auswirkungen
 
-## Umsetzungd Problem
+#### Umsetzungd Problem
 - zu wilde scenarien: möchte man so etwas darstellen brächte man die entsprechenden assets
