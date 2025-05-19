@@ -3,6 +3,7 @@
 Operation, Event und Objective umgesetzt.
 
 Probleme:
+- weitere probleme mit persönlichkeits wechseln --> immer abwechselnd user - llm - user - llm
 - langsame entwiclung, weil mann immer wieder auf die llms warten muss
 - () als command syntax ungeeignet, da die llm diese immer wieder in ihrem text verwendet
 
