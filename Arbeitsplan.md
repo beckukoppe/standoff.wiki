@@ -7,6 +7,8 @@ Probleme:
 - langsame entwiclung, weil mann immer wieder auf die llms warten muss
 - () als command syntax ungeeignet, da die llm diese immer wieder in ihrem text verwendet
 
+---
+
 ### Woche 8
 - Roleplay-Demo work in progress -> mehr Zeit zum Verfeinern
 - **Herausforderungen**: 
@@ -29,7 +31,12 @@ Probleme:
 
 - Wie soll die Präsentation aussehen?
 
+
+---
+
 ### Woche 7
+
+---
 
 ### Woche 5+6
 - Docker Container fertig stellen
