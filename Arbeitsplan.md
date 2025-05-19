@@ -15,6 +15,8 @@ Probleme:
 - langsame entwiclung, weil mann immer wieder auf die llms warten muss
 - () als command syntax ungeeignet, da die llm diese immer wieder in ihrem text verwendet
 
+[Teschnische Lektionen](https://github.com/beckukoppe/standoff/wiki/Teschnische Lektionen)
+
 Frage:
 - wann präsentations termin
 
