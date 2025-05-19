@@ -1,3 +1,8 @@
+### Woche 9 + 10
+
+Probleme:
+-langsame entwiclung, weil mann immer wieder auf die llms warten muss
+- () las command syntax ungeeignet, da die llm diese immer wieder in ihrem text verwendet
 
 ### Woche 8
 - Roleplay-Demo work in progress -> mehr Zeit zum Verfeinern
