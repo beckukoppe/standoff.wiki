@@ -8,7 +8,7 @@ TODO
 
 Operation, Event und Objective umgesetzt.
 
-[Prompt](https://github.com/beckukoppe/standoff/wiki/Ueberblick)
+[Überblick Operation](https://github.com/beckukoppe/standoff/wiki/Ueberblick)
 
 Probleme:
 - weitere probleme mit persönlichkeits wechseln --> immer abwechselnd user - llm - user - llm
