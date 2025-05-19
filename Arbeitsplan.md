@@ -6,7 +6,7 @@ TODO
 
 ### Woche 9 + 10
 
-Operation, Event und Objective umgesetzt.
+Operation (und Event und Objective) umgesetzt.
 
 [Überblick Operation](https://github.com/beckukoppe/standoff/wiki/Ueberblick)
 
