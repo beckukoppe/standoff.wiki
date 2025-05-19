@@ -1,3 +1,9 @@
+TODO
+
+- Präsentation vorbereiten
+
+---
+
 ### Woche 9 + 10
 
 Operation, Event und Objective umgesetzt.
