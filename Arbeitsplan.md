@@ -9,7 +9,6 @@ Probleme:
 
 Frage:
 - wann präsentations termin
-- online oder in person?
 
 ---
 
