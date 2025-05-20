@@ -21,6 +21,7 @@ TODO
 
 #### Probleme:
 - langsame Entwicklung, weil mann immer wieder auf die LLMs warten muss -> Lösung wäre vorgefertigte memory (auch Aufwand)
+- LLM generiert oft die gleichen Namen
 
 [Technische Lektionen](https://github.com/beckukoppe/standoff/wiki/Technische-Lektionen)
 
