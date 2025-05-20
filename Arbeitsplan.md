@@ -14,6 +14,8 @@ TODO
 
 - [Überblick Operation](https://github.com/beckukoppe/standoff/wiki/Ueberblick)
 
+- [Beispiel](https://github.com/beckukoppe/standoff/wiki/Operation-Beispiel)
+
 #### Gelöst:
 - weitere probleme mit persönlichkeits wechseln --> immer abwechselnd user - llm - user - llm
 
