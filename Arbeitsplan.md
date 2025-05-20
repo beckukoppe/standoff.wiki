@@ -2,6 +2,9 @@ TODO
 
 - Präsentation vorbereiten
 
+NICHT UMGESETZT
+- ins wort fallen
+
 ---
 
 ### Woche 9 + 10
