@@ -20,7 +20,7 @@ TODO
 #### Probleme:
 - langsame Entwicklung, weil mann immer wieder auf die LLMs warten muss -> Lösung wäre vorgefertigte memory (auch Aufwand)
 
-[Technische Lektionen](https://github.com/beckukoppe/standoff/wiki/Teschnische%20Lektionen)
+[Technische Lektionen](https://github.com/beckukoppe/standoff/wiki/Technische-Lektionen)
 
 
 #### Frage:
