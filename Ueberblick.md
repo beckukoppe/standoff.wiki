@@ -21,3 +21,7 @@
 - Gespräche oder Operations nach wenigen Schritten von außen beenden
 
 Kurz: Die erzählerische Kontrolle sollte nicht von einer LLM übernommen werden
+
+## Beispiele
+[Gut.pdf](https://github.com/user-attachments/files/20334697/Gut.pdf)
+[Schelcht.pdf](https://github.com/user-attachments/files/20334700/Schelcht.pdf)
