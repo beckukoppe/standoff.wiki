@@ -9,3 +9,6 @@ Vorher festlegen, welche features es geben soll. (es ist viel möglich, alles ge
 
 #### Code
 Tests für die deterministischen Teile des Codes - command parser Fehler sind ärgerlich, weil man nicht erkennt ob llm oder parser versagt hat
+
+__Idee__
+- JSON Parser verwenden, um Fehler im Code (eigener Parser) zu vermeiden
