@@ -22,9 +22,6 @@ TODO
 
 [Technische Lektionen](https://github.com/beckukoppe/standoff/wiki/Teschnische%20Lektionen)
 
-### Idee
-- JSON Parser verwenden, um Fehler im Code (eigener Parser) zu vermeiden
-
 
 #### Frage:
 - Wann ist der Präsentationstermin geplant?
