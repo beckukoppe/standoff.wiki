@@ -4,10 +4,10 @@
 
 ## Systhematischer Vorgehen
 
-#### Anforderungen
+### Anforderungen
 Vorher festlegen, welche features es geben soll. (es ist viel möglich, alles geht nicht)
 
-#### Code
+### Code
 Tests für die deterministischen Teile des Codes - command parser Fehler sind ärgerlich, weil man nicht erkennt ob llm oder parser versagt hat
 
 __Idee__
