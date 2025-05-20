@@ -18,7 +18,7 @@ TODO
 - weitere probleme mit persönlichkeits wechseln --> immer abwechselnd user - llm - user - llm
 
 #### Probleme:
-- langsame Entwiclung, weil mann immer wieder auf die llms warten muss -> Lösung wäre vorgefertigte memory (aber auch das aufwand einzuführen)
+- langsame Entwicklung, weil mann immer wieder auf die LLMs warten muss -> Lösung wäre vorgefertigte memory (auch Aufwand)
 
 [Technische Lektionen](https://github.com/beckukoppe/standoff/wiki/Teschnische%20Lektionen)
 
