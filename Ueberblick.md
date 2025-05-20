@@ -26,3 +26,7 @@ Kurz: Die erzählerische Kontrolle sollte nicht von einer LLM übernommen werden
 [Gut.pdf](https://github.com/user-attachments/files/20334697/Gut.pdf)
 
 [Schelcht.pdf](https://github.com/user-attachments/files/20334700/Schelcht.pdf)
+
+[dynamic_log.txt](https://github.com/user-attachments/files/20335022/dynamic_log.txt)
+
+[end_log.txt](https://github.com/user-attachments/files/20335029/end_log.txt)
