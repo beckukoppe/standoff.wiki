@@ -1,4 +1,4 @@
-## Idee
+## Ausgangs Idee
 - llm bestimmt wann welche operations möglich sind
 - etwa special-operation team einsetzen oder Scharfschützen
 
@@ -15,3 +15,9 @@
 
 #### Umsetzungd Problem
 - zu wilde scenarien: möchte man so etwas darstellen brächte man die entsprechenden assets
+
+## Mögliche Lösung
+- Scenarien eng vorgeben. Nur den genauen Ablauf und Wortwahl in Dialogen von der LLM machen lassen
+- Gespräche oder Operations nach wenigen Schritten von außen beenden
+
+Kurz: Die erzählerische Kontrolle sollte nicht von einer LLM übernommen werden
