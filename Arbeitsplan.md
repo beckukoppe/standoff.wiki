@@ -6,11 +6,13 @@ TODO
 
 ### Woche 9 + 10
 
+- [Neue Chat-Struktur](https://raw.githubusercontent.com/beckukoppe/standoff-material/refs/heads/main/new_chat_structure.png) -> verhindert Rollenwechsel
+
 #### Operation
 
-Operation (und Event und Objective) umgesetzt.
+- Operation (und Event und Objective) umgesetzt.
 
-[Überblick Operation](https://github.com/beckukoppe/standoff/wiki/Ueberblick)
+- [Überblick Operation](https://github.com/beckukoppe/standoff/wiki/Ueberblick)
 
 #### Gelöst:
 - weitere probleme mit persönlichkeits wechseln --> immer abwechselnd user - llm - user - llm
@@ -18,10 +20,11 @@ Operation (und Event und Objective) umgesetzt.
 #### Probleme:
 - langsame Entwiclung, weil mann immer wieder auf die llms warten muss -> Lösung wäre vorgefertigte memory (aber auch das aufwand einzuführen)
 
-[Teschnische Lektionen](https://github.com/beckukoppe/standoff/wiki/Teschnische Lektionen)
+[Technische Lektionen](https://github.com/beckukoppe/standoff/wiki/Teschnische%20Lektionen)
 
 #### Frage:
-- wann präsentations termin
+- Wann ist der Präsentationstermin geplant?
+- Was soll noch gemacht werden?
 
 ---
 
